@@ -30,4 +30,4 @@ node sandbox-cli/verify.mjs ./examples/upstream-form-md5.driver.js
 
 ## 真实通道
 
-这个仓库只检查文件形状和一条本地样例。已经在线上跑通的驱动、从文档自动生成驱动的流程，以及生产环境的宿主，不在这里。联系方式等统一说明页开放后再写进本仓库。
+这个仓库只检查文件形状和一条本地样例。已经在线上跑通的驱动、从文档自动生成驱动的流程，以及生产环境的宿主，不在这里。联系方式见 https://ixnode-pay.github.io/ixnode-platform-overview/ 。换号只改那一页。
