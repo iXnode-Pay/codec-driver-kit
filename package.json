@@ -1,0 +1,12 @@
+{
+  "name": "codec-driver-kit",
+  "private": true,
+  "type": "module",
+  "description": "Local checker for single-file payment codec drivers.",
+  "scripts": {
+    "demo": "node examples/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
